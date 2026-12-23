@@ -21,10 +21,10 @@ Each README explains what runs, how to start it, what was tested and where the l
 
 ## Tools I work with
 
-**Interfaces:** React, Next.js, TypeScript, JavaScript, Tailwind CSS
-**Backend and data:** Node.js, Express, Python, Flask, MongoDB, PostgreSQL, MySQL
-**Beyond the browser:** Java Swing, OpenCV, scikit-learn
-**Shipping:** Git, GitHub, Vercel
+- **Interfaces:** React, Next.js, TypeScript, JavaScript, Tailwind CSS
+- **Backend and data:** Node.js, Express, Python, Flask, MongoDB, PostgreSQL, MySQL
+- **Beyond the browser:** Java Swing, OpenCV, scikit-learn
+- **Shipping:** Git, GitHub, Vercel
 
 ## Connect
 
